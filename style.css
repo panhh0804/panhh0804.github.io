@@ -2726,3 +2726,41 @@ a:hover::after {
         opacity: 1;
     }
 }
+
+/* Timeline only: fit the visible seal to 18px, excluding source margins. */
+.academic-institution,
+.internship-card-heading h3 {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.academic-institution::before,
+.internship-card-heading h3::before {
+    content: "";
+    flex: 0 0 72px;
+    height: 72px;
+    margin: -28px -27px;
+    transform: scale(0.25);
+    filter: blur(1.2px);
+    background: url("assets/logos/neu.png") no-repeat 46.81% 61.54% / 119.67% auto;
+}
+
+.academic-step-zju .academic-institution::before {
+    background: url("assets/logos/zju.png") no-repeat 46.85% 56.41% / 181.71% auto;
+}
+
+.internship-card-tsinghua h3::before {
+    background: url("assets/logos/tsinghua.jpg") no-repeat 48.61% 46.75% / 324.83% auto;
+}
+
+.internship-card-heading h3 {
+    margin-left: 0;
+}
+
+@media (min-width: 861px) and (max-width: 930px) {
+    .academic-step:first-child .academic-institution {
+        margin-left: -7px;
+        gap: 3px;
+    }
+}
