@@ -2037,9 +2037,24 @@ a:hover::after {
     box-shadow: none;
 }
 
+.profile-roles {
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--color-secondary);
+    text-wrap: balance;
+}
+
+html:lang(zh) .profile-roles {
+    display: none;
+}
+
+:lang(en).profile-roles {
+    font-style: italic;
+}
+
 .contact {
     gap: 10px 18px;
-    margin-top: 22px;
+    margin-top: 12px;
 }
 
 .contact-item {
