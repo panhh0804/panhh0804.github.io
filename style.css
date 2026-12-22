@@ -2817,3 +2817,41 @@ a:hover::after {
         white-space: nowrap;
     }
 }
+
+.internship-notice {
+    margin: 12px 0 0 4px;
+    font: 15px var(--font-sans);
+    padding: 15px 18px;
+    background: #eef5fc;
+    border: 1px solid #c7dcf0;
+    border-left: 4px solid #4276a3;
+    border-radius: 8px;
+    color: #243f59;
+}
+
+
+.internship-notice p {
+    margin: 0;
+    text-align: left;
+    line-height: 1.65;
+}
+
+.internship-notice strong,
+.internship-notice a {
+    color: #154f82;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.internship-notice a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.internship-notice a::after { display: none; }
+
+@media (max-width: 600px) {
+    .internship-notice {
+        padding: 12px;
+    }
+}
