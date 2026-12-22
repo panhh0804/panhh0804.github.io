@@ -20,7 +20,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
-    <link rel="stylesheet" href="style.css?v=24">
+    <link rel="stylesheet" href="style.css?v=25">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&amp;family=Noto+Sans+SC:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
@@ -108,10 +108,10 @@
             </div>
             <div class="news-item">
                 <time datetime="2026-02"><strong data-i18n="news.cvprDate">[Feb. 2026]</strong></time>
-                <p data-i18n="news.cvpr">🎉 One paper has been accepted to CVPR 2026 as a co-first author!</p>
+                <p data-i18n-html="news.cvpr">🎉 Our paper <strong>LaPR</strong> has been accepted to <strong>CVPR 2026</strong>!</p>
             </div>
             <aside class="internship-notice">
-                <p data-i18n-html="news.internship">I am currently seeking a <strong>research internship</strong>. You're welcome to <a href="mailto:panhh@mails.neu.edu.cn">contact me</a> if you have any opportunities.</p>
+                <p data-i18n-html="news.internship">I am open to <strong>research internship opportunities</strong>. Feel free to <a href="mailto:panhh@mails.neu.edu.cn">contact me</a>!</p>
             </aside>
         </section>
 
@@ -120,13 +120,13 @@
             <h2 class="section-title" data-i18n="section.biography">Biography</h2>
             <div class="section-body">
                 <p data-i18n-html="bio.p1">I am an undergraduate student majoring in Computer Science and Technology at <a class="institution-link" href="https://www.neu.edu.cn/" target="_blank" rel="noopener noreferrer">Northeastern University</a>. I will join the School of Artificial Intelligence at <a class="institution-link" href="https://www.zju.edu.cn/" target="_blank" rel="noopener noreferrer">Zhejiang University</a> as a direct-entry Ph.D. student in Fall 2027.</p>
-                <p data-i18n-html="bio.p2">Previously, I was a research intern at <a class="institution-link" href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">Tsinghua University</a>, where I worked on <strong>Visual In-Context Learning</strong> and <strong>Visual Abstract Reasoning</strong>. My current research interests lie in <strong>Embodied AI</strong> and <strong>World Models</strong>.</p>
+                <p data-i18n-html="bio.p2">Previously, I was a research intern at <a class="institution-link" href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">Tsinghua University</a>, where I worked on <strong>Visual In-Context Learning</strong> and <strong>Visual Abstract Reasoning</strong>. My research interests center on <strong>Spatial Intelligence</strong>, <strong>Embodied Intelligence</strong>, and <strong>AI Agents</strong>.</p>
             </div>
 
             <!-- Education and Internship Timeline -->
             <ol class="academic-timeline" aria-label="Education timeline">
                 <li class="academic-step academic-step-math">
-                    <time class="academic-period" datetime="2023-09">2023.09 — 2024.06</time>
+                    <time class="academic-period" datetime="2023-09" data-end="2024-06">2023.09 — 2024.06</time>
                     <article class="academic-card">
                         <div class="academic-institution"><span class="school-name" data-i18n="institution.neu">Northeastern University</span></div>
                         <h3 data-i18n="education.math.degree">Mathematics (B.Sc., Year 1)</h3>
@@ -135,7 +135,7 @@
                     <svg class="academic-connector" viewBox="0 0 36 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M2 0 C2 7 10 12 34 16"></path></svg>
                 </li>
                 <li class="academic-step academic-step-cs">
-                    <time class="academic-period" datetime="2024-09" data-i18n="education.cs.date">2024.09 — 2027.06 (Expected)</time>
+                    <time class="academic-period" datetime="2024-09" data-end="2027-06" data-expected>2024.09 — 2027.06 (Expected)</time>
                     <article class="academic-card">
                         <div class="academic-institution"><span class="school-name" data-i18n="institution.neu">Northeastern University</span></div>
                         <h3 data-i18n="education.cs.degree">Computer Science and Technology (B.Sc.)</h3>
@@ -144,7 +144,7 @@
                     <svg class="academic-connector" viewBox="0 0 36 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M2 0 C2 7 10 12 34 16"></path></svg>
                 </li>
                 <li class="academic-step academic-step-zju">
-                    <time class="academic-period" datetime="2027-09" data-i18n="education.zju.date">2027.09 —</time>
+                    <time class="academic-period" datetime="2027-09" data-end="">2027.09 —</time>
                     <article class="academic-card">
                         <div class="academic-institution"><span class="school-name" data-i18n="institution.zju">Zhejiang University</span></div>
                         <h3 data-i18n-html="education.zju.degree">Artificial Intelligence (Direct-entry Ph.D.) <span class="incoming-label">Incoming</span></h3>
@@ -152,15 +152,10 @@
                     <svg class="academic-connector" viewBox="0 0 36 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M2 0 C2 7 10 12 34 16"></path></svg>
                 </li>
             </ol>
-            <div class="internship-timeline" aria-label="Research internship timeline">
-                <span class="internship-range internship-range-neunlp" aria-hidden="true"></span>
-                <span class="internship-range internship-range-tsinghua" aria-hidden="true"></span>
-                <svg class="internship-links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-                    <path d="M46.5 4 C46.5 17 35 18 35 29"></path>
-                    <path d="M58.5 10 C58.5 20 68 20 68 29"></path>
-                </svg>
+            <div class="internship-timeline" aria-label="Research experience timeline">
+                <svg class="internship-links" aria-hidden="true" focusable="false"></svg>
                 <article class="internship-card internship-card-neunlp">
-                    <time datetime="2025-07">2025.07 — 2025.09</time>
+                    <time datetime="2025-07" data-end="2025-09">2025.07 — 2025.09</time>
                     <div class="internship-card-heading">
                         <h3>NEUNLPLab</h3>
                         <span><i class="fas fa-briefcase" aria-hidden="true"></i><span data-i18n="internship.role">Research Intern</span></span>
@@ -168,13 +163,21 @@
                     <p data-i18n="internship.flexi">Full-Duplex Speech Dialogue Evaluation Benchmark (FLEXI)</p>
                 </article>
                 <article class="internship-card internship-card-tsinghua">
-                    <time datetime="2025-08">2025.08 — 2026.07</time>
+                    <time datetime="2025-08" data-end="2026-07">2025.08 — 2026.07</time>
                     <div class="internship-card-heading">
                         <h3 class="school-name" data-i18n="institution.tsinghua">Tsinghua University</h3>
                         <span><i class="fas fa-briefcase" aria-hidden="true"></i><span data-i18n="internship.role">Research Intern</span></span>
                     </div>
                     <!-- <p data-i18n="internship.tsinghua.topic">Visual In-Context Learning and Visual Abstract Reasoning (LaPR, MIRA)</p> -->
                     <p data-i18n="internship.tsinghua.topic">Visual In-Context Learning (LaPR)</p>
+                </article>
+                <article class="internship-card internship-card-thesis">
+                    <time datetime="2026-11" data-end="present">2026.11 — Present</time>
+                    <div class="internship-card-heading">
+                        <h3 class="school-name" data-i18n="institution.zju">Zhejiang University</h3>
+                        <span><i class="fas fa-graduation-cap" aria-hidden="true"></i><span data-i18n="thesis.role">Undergraduate Research</span></span>
+                    </div>
+                    <p data-i18n="thesis.topic">Embodied AI</p>
                 </article>
             </div>
         </section>
@@ -184,7 +187,7 @@
             <h2 class="section-title" data-i18n="section.research">Research Interests</h2>
             <div class="section-body">
                 <p class="research-statement" data-i18n-html="research.statement">
-                    My research interests center on <strong>Spatial Intelligence</strong>, <strong>Embodied Intelligence</strong>, and <strong>AI Agents</strong>. I study how intelligent systems understand and reason about 3D space, scene structure, and physical relations; how agents learn perception-planning-action loops in real or simulated environments; and how multimodal agents plan tasks, use tools, interact with environments, and act autonomously over long horizons.
+                    I am interested in how intelligent agents perceive, understand, and interact with the physical world. My research explores <strong>spatial reasoning</strong> in complex environments, <strong>embodied learning</strong> through interaction, and <strong>long-horizon decision-making</strong> for autonomous agents.
                 </p>
             </div>
         </section>
@@ -276,9 +279,9 @@
                         </div>
                     </div>
                     <div class="exp-body">
-                        <p data-i18n="experience.lapr.summary">To address performance degradation caused by prompt retrieval that overlooks label consistency in visual in-context learning (VICL), I led the development of the label-aware prompt retrieval framework LaPR:</p>
+                        <p data-i18n="experience.lapr.summary">I co-led the development of LaPR, a label-aware prompt retrieval framework for visual in-context learning.</p>
                         <ul>
-                            <li data-i18n="experience.lapr.b1">Designed a joint image-label representation that incorporates visual label information into in-context prompts.</li>
+                            <li data-i18n="experience.lapr.b1">Co-designed a joint image-label representation that incorporates visual label information into in-context prompts.</li>
                             <li data-i18n="experience.lapr.b2">Introduced mixture-of-experts (MoE) modules with query-adaptive routing in both prompt and query encoders to maintain label consistency.</li>
                             <li data-i18n="experience.lapr.b3">Achieved state-of-the-art results on foreground segmentation, object detection, and image colorization.</li>
                             <li data-i18n-html="experience.lapr.b4">Published at <strong>CVPR 2026</strong> as a co-first author.</li>
@@ -335,26 +338,26 @@
             <div class="award-list">
                 <div class="award-item">
                     <div class="award-icon"><i class="fas fa-chart-line"></i></div>
-                    <div class="award-name" data-i18n="award.cumcm">National College Student Mathematical Modeling Contest, National Second Prize</div>
-                    <div class="award-note"><i class="fas fa-arrow-trend-up"></i><span data-i18n="award.national.rank">National top 2.43%</span></div>
+                    <div class="award-name" data-i18n="award.cumcm">China Undergraduate Mathematical Contest in Modeling (CUMCM), National Second Prize</div>
+                    <div class="award-note"><i class="fas fa-arrow-trend-up"></i><span data-i18n="award.national.rank">National Top 2.43%</span></div>
                     <div class="award-year">2025</div>
                 </div>
                 <div class="award-item">
                     <div class="award-icon"><i class="fas fa-globe"></i></div>
-                    <div class="award-name" data-i18n="award.mcm">Mathematical Contest in Modeling (MCM/ICM), Honorable Mention</div>
-                    <div class="award-note"><i class="fas fa-medal"></i><span data-i18n="award.twice">Awarded twice</span></div>
+                    <div class="award-name" data-i18n="award.mcm">COMAP MCM/ICM, Honorable Mention</div>
+                    <div class="award-note"><i class="fas fa-medal"></i><span data-i18n="award.twice">Awarded Twice</span></div>
                     <div class="award-year">2025, 2026</div>
                 </div>
                 <div class="award-item">
                     <div class="award-icon"><i class="fas fa-medal"></i></div>
-                    <div class="award-name" data-i18n="award.student">Outstanding Student Honor</div>
-                    <div class="award-note"><i class="fas fa-ranking-star"></i><span data-i18n="award.school.top1">Top 1% in the school</span></div>
+                    <div class="award-name" data-i18n="award.student">Outstanding Student Exemplar</div>
+                    <div class="award-note"><i class="fas fa-ranking-star"></i><span data-i18n="award.school.top1">Top 1% in the college</span></div>
                     <div class="award-year">2024</div>
                 </div>
                 <div class="award-item">
                     <div class="award-icon"><i class="fas fa-coins"></i></div>
-                    <div class="award-name" data-i18n="award.scholarship">University First-Class Scholarship</div>
-                    <div class="award-note"><i class="fas fa-ranking-star"></i><span data-i18n="award.school.top3">Top 3% in the school</span></div>
+                    <div class="award-name" data-i18n="award.scholarship">First-Class Scholarship</div>
+                    <div class="award-note"><i class="fas fa-ranking-star"></i><span data-i18n="award.school.top3">Top 3% in the college</span></div>
                     <div class="award-year">2024</div>
                 </div>
             </div>
@@ -450,26 +453,26 @@
             'news.date': '[2026年9月]',
             'news.zju': `🎉 我已获得<a class="institution-link" href="https://www.zju.edu.cn/" target="_blank" rel="noopener noreferrer">浙江大学</a>人工智能学院直博录取资格，计划于 2027 年秋季入学。`,
             'bio.p1': `我是<a class="institution-link" href="https://www.neu.edu.cn/" target="_blank" rel="noopener noreferrer">东北大学</a>计算机科学与技术专业的本科生，将于 2027 年秋季进入<a class="institution-link" href="https://www.zju.edu.cn/" target="_blank" rel="noopener noreferrer">浙江大学</a>人工智能学院直接攻读博士学位。`,
-            'bio.p2': `我曾在<a class="institution-link" href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">清华大学</a>开展科研实习，研究<strong>视觉上下文学习</strong>和<strong>视觉抽象推理</strong>。我目前的研究兴趣是<strong>具身智能</strong>和<strong>世界模型</strong>。`,
+            'bio.p2': `我曾在<a class="institution-link" href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">清华大学</a>开展科研实习，研究<strong>视觉上下文学习</strong>和<strong>视觉抽象推理</strong>。我的研究兴趣集中于<strong>空间智能</strong>、<strong>具身智能</strong>和<strong>智能体</strong>。`,
             'news.cvprDate': '[2026 年 2 月]',
-            'news.cvpr': '🎉 我以共同第一作者身份参与的一篇论文被 CVPR 2026 接收！',
-            'news.internship': `我目前正在寻找<strong>科研实习</strong>机会。如果您有合适的机会，欢迎<a href="mailto:panhh@mails.neu.edu.cn">联系我</a>。`,
+            'news.cvpr': '🎉 我们的论文 <strong>LaPR</strong> 已被 <strong>CVPR 2026</strong> 接收！',
+            'news.internship': `我正在寻找<strong>科研实习机会</strong>，欢迎随时<a href="mailto:panhh@mails.neu.edu.cn">联系我</a>！`,
             'institution.neu': '东北大学',
             'institution.zju': '浙江大学',
             'institution.tsinghua': '清华大学',
             'education.math.degree': '数学类（本科｜大一转出）',
             'education.math.rank': '大一学年 <strong>专业前 5%</strong>',
-            'education.cs.date': '2024.09 — 2027.06（预计）',
             'education.cs.degree': '计算机科学与技术（本科｜大二转入）',
             'education.cs.rank': '<strong>大学三年综合排名 9/215（专业前 4.2%）</strong>',
-            'education.zju.date': '2027.09 —',
             'education.zju.degree': '人工智能（推免直博） <span class="incoming-label">拟入学</span>',
+            'thesis.role': '本科科研',
+            'thesis.topic': '具身智能',
             'internship.role': '科研实习',
             'internship.flexi': '全双工语音对话模型评估基准（FLEXI）研究',
             // 'internship.tsinghua.topic': '视觉上下文学习与视觉抽象推理（LaPR、MIRA）',
             'internship.tsinghua.topic': '视觉上下文学习（LaPR）',
             'section.research': '研究兴趣',
-            'research.statement': '我的研究兴趣集中于<strong>空间智能（Spatial Intelligence）</strong>、<strong>具身智能（Embodied Intelligence）</strong>与<strong>智能体（AI Agent）</strong>。我关注智能系统对三维空间、场景结构与物理关系的理解与推理，研究感知、规划与行动闭环，以及智能体在真实或仿真环境中的学习，并进一步探索多模态智能体的任务规划、工具使用、环境交互与长程自主行动能力。',
+            'research.statement': '我关注智能体如何感知和理解物理世界，以及如何与之交互。我的研究涉及复杂环境中的<strong>空间推理</strong>、通过交互开展的<strong>具身学习</strong>，以及自主智能体的<strong>长程决策</strong>。',
             'section.publications': '论文发表',
             'publication.view': '查看大图',
             'publication.equal': '共同第一作者，贡献相同。',
@@ -480,8 +483,8 @@
             'project.description': '构建“规划—定位—推理—审核—修正”的多智能体闭环，通过 Super / Macro / Micro Event 多级记忆图谱定位长视频中的关键片段，并结合帧级视觉推理与 Visual Critic 证据审核，实现可追溯、可自我修正的长视频问答。',
             'section.experience': '科研经历',
             'experience.lapr.title': '基于标签感知提示检索（LaPR）的视觉上下文学习研究',
-            'experience.lapr.summary': '针对视觉上下文学习（VICL）中示例检索忽略标签一致性导致性能退化的问题，主导提出并开发了标签感知提示检索框架（LaPR）：',
-            'experience.lapr.b1': '设计图像-标签联合表示，在上下文提示中引入视觉标签信息；',
+            'experience.lapr.summary': '我与合作者共同主导了 LaPR 的开发。LaPR 是面向视觉上下文学习的标签感知提示检索框架。',
+            'experience.lapr.b1': '共同设计图像-标签联合表示，在上下文提示中引入视觉标签信息；',
             'experience.lapr.b2': '在提示、查询两侧编码器中引入带查询自适应路由的专家混合机制（MoE）确保标签一致性；',
             'experience.lapr.b3': '在前景分割、目标检测和图像着色任务上取得 SOTA 效果；',
             'experience.lapr.b4': '以共同第一作者身份在 <strong>CVPR 2026</strong> 发表论文。',
@@ -497,9 +500,9 @@
             'experience.flexi.b2': '负责基准测试所需实验数据的筛选和清洗；',
             'experience.flexi.b3': '协助进行对现有开源 LLMs 的性能评估。',
             'section.awards': '代表性获奖',
-            'award.cumcm': '全国大学生数学建模竞赛，国家级二等奖',
+            'award.cumcm': '全国大学生数学建模竞赛（CUMCM），国家级二等奖',
             'award.national.rank': '全国前 2.43%',
-            'award.mcm': '美国大学生数学建模竞赛（MCM/ICM），Honorable Mention',
+            'award.mcm': '美国大学生数学建模竞赛（COMAP MCM/ICM），Honorable Mention',
             'award.twice': '两次获奖',
             'award.student': '优秀学生标兵',
             'award.school.top1': '学院前 1%',
@@ -564,7 +567,7 @@
             languageToggle.setAttribute('aria-label', currentLanguage === 'zh' ? '切换至英文版' : 'Switch to the Chinese version');
             document.querySelector('.navbar').setAttribute('aria-label', currentLanguage === 'zh' ? '主导航' : 'Primary navigation');
             document.querySelector('.academic-timeline').setAttribute('aria-label', currentLanguage === 'zh' ? '教育经历时间轴' : 'Education timeline');
-            document.querySelector('.internship-timeline').setAttribute('aria-label', currentLanguage === 'zh' ? '科研实习时间轴' : 'Research internship timeline');
+            document.querySelector('.internship-timeline').setAttribute('aria-label', currentLanguage === 'zh' ? '科研经历时间轴' : 'Research experience timeline');
             document.querySelector('.pub-visual').setAttribute('aria-label', currentLanguage === 'zh' ? '查看 LaPR 框架图' : 'View the LaPR framework figure');
             document.querySelector('.project-link')?.setAttribute('aria-label', currentLanguage === 'zh' ? '在 GitHub 上查看 LongVideoClaw' : 'View LongVideoClaw on GitHub');
             document.querySelector('.visitor-stats').setAttribute('aria-label', currentLanguage === 'zh' ? '网站浏览量' : 'Total page views');
@@ -588,6 +591,83 @@
         });
 
         applyLanguage(currentLanguage);
+        languageToggle.addEventListener('click', renderTimeline);
+        const timeline = document.querySelector('.internship-timeline');
+        const education = document.querySelector('.academic-timeline');
+        const links = timeline.querySelector('svg');
+
+        // Month intervals include both endpoints. Each education card has its own scale.
+        function monthIndex(value) {
+            const [year, month] = value.split('-').map(Number);
+            return year * 12 + month - 1;
+        }
+
+        function renderTimeline() {
+            const now = new Date();
+            const current = now.getFullYear() * 12 + now.getMonth();
+            const zh = currentLanguage === 'zh';
+            function interval(time) {
+                const start = monthIndex(time.dateTime);
+                const end = time.dataset.end;
+                const ongoing = end === 'present';
+                const label = ongoing ? (zh ? '至今' : 'Present') : end.replace('-', '.');
+                time.textContent = time.dateTime.replace('-', '.') + ' —' + (label ? ' ' + label : '')
+                    + (time.hasAttribute('data-expected') ? (zh ? '（预计）' : ' (Expected)') : '');
+                return {start, stop: end && !ongoing ? monthIndex(end) + 1 : current + 1};
+            }
+            const stages = Array.from(education.children, step => {
+                const dates = interval(step.querySelector('time'));
+                return {...dates, left: step.offsetLeft, right: step.offsetLeft + step.offsetWidth};
+            });
+            const entries = Array.from(timeline.querySelectorAll('article'), card =>
+                ({card, ...interval(card.querySelector('time'))}));
+            links.replaceChildren();
+            timeline.querySelectorAll('.internship-range').forEach(bar => bar.remove());
+            if (!links.getClientRects().length) return;
+
+            function position(month) {
+                let previous = stages[0];
+                for (const stage of stages) {
+                    if (month < stage.start) {
+                        if (stage === previous) return stage.left;
+                        return previous.right + (stage.left - previous.right) *
+                            (month - previous.stop) / (stage.start - previous.stop);
+                    }
+                    if (month <= stage.stop) return stage.left + (stage.right - stage.left) *
+                        (month - stage.start) / (stage.stop - stage.start);
+                    previous = stage;
+                }
+                return previous.right;
+            }
+
+            const lanes = [];
+            for (const {card, start, stop} of entries.sort((a,b) => a.start - b.start)) {
+                if (start >= stop) continue;
+                let lane = lanes.findIndex(last => last <= start);
+                if (lane < 0) lane = lanes.length;
+                lanes[lane] = stop;
+                const left = position(start), right = position(stop);
+                const bar = document.createElement('span');
+                bar.className = 'internship-range';
+                bar.setAttribute('aria-hidden', 'true');
+                Object.assign(bar.style, {left: left + 'px', width: (right-left) + 'px',
+                    top: (3 + lane * 9) + 'px', background: getComputedStyle(card).getPropertyValue('--intern-color')});
+                timeline.append(bar);
+                let x = (left + right) / 2;
+                const y = bar.offsetTop + bar.offsetHeight / 2;
+                const target = card.offsetLeft + card.offsetWidth / 2;
+                if (Math.abs(x - target) < 10) x += Math.min(24, (right - left) / 4);
+                const mid = (y + card.offsetTop) / 2;
+                const path = document.createElementNS(links.namespaceURI, 'path');
+                path.setAttribute('d', `M${x} ${y} C${x} ${mid} ${target} ${mid} ${target} ${card.offsetTop}`);
+                links.append(path);
+            }
+        }
+        new ResizeObserver(renderTimeline).observe(education);
+        document.addEventListener('visibilitychange', () => {
+            if (!document.hidden) renderTimeline();
+        });
+        renderTimeline();
 
         // Busuanzi rejects file://, localhost and IP previews. Only request a
         // real page-view count on a public hostname, and never leave the UI
