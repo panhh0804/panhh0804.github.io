@@ -1631,7 +1631,7 @@ a:hover::after {
     margin-top: 0;
 }
 
-.publication-entry .pub-buttons a {
+.publication-entry .pub-buttons :is(a, button) {
     display: inline-block;
     padding: 1px 9px;
     border: 1px solid #8f9ba6;
@@ -1644,7 +1644,7 @@ a:hover::after {
     line-height: 1.7;
 }
 
-.publication-entry .pub-buttons a:hover {
+.publication-entry .pub-buttons :is(a, button):hover {
     border-color: var(--color-accent-light);
     background: transparent;
     color: var(--color-accent-light);
@@ -2654,7 +2654,7 @@ a:hover::after {
         max-width: 460px;
     }
 
-    .publication-entry .pub-buttons a {
+    .publication-entry .pub-buttons :is(a, button) {
         flex: 0 0 auto;
     }
 
@@ -2762,5 +2762,58 @@ a:hover::after {
     .academic-step:first-child .academic-institution {
         margin-left: -7px;
         gap: 3px;
+    }
+}
+
+.equal-note {
+    color: var(--color-muted);
+    font-size: 12px;
+}
+
+.pub-authors sup, .equal-note sup {
+    color: var(--color-accent);
+    line-height: 0;
+}
+
+#bib-toggle, #bib-copy {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+#lapr-citation {
+    margin-top: 10px;
+    padding: 10px 12px;
+    background: #f6f8fa;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+#lapr-citation pre {
+    margin-top: 6px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 12px;
+}
+
+#bib-copy {
+    border: none;
+    background: transparent;
+    color: var(--color-accent);
+    font-size: inherit;
+}
+
+@media (max-width: 768px) {
+    .contact {
+        gap: 6px clamp(8px, 3vw, 18px);
+    }
+
+    .contact-item[href^="mailto:"] {
+        flex-basis: 100%;
+        justify-content: center;
+    }
+
+    .contact-item {
+        gap: 4px;
+        white-space: nowrap;
     }
 }

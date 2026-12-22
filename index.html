@@ -20,7 +20,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
-    <link rel="stylesheet" href="style.css?v=21">
+    <link rel="stylesheet" href="style.css?v=22">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&amp;family=Noto+Sans+SC:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
@@ -112,12 +112,9 @@
         <section class="section" id="about">
             <h2 class="section-title" data-i18n="section.biography">Biography</h2>
             <div class="section-body">
-                <p data-i18n-html="bio.p1">
-                    I am currently an undergraduate student majoring in Computer Science and Technology at <a class="institution-link" href="https://www.neu.edu.cn/" target="_blank" rel="noopener noreferrer">Northeastern University</a>. During my undergraduate studies, I conducted a research internship at <a class="institution-link" href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">Tsinghua University</a>. My work has focused on <strong>Visual In-Context Learning</strong>, <strong>Multimodal Large Language Models</strong>, and <strong>Visual Abstract Reasoning</strong>, with an emphasis on leveraging in-context examples to improve task adaptation and strengthening models' understanding and reasoning over visual structures and abstract rules.
-                </p>
-                <p data-i18n-html="bio.p2">
-                    During my doctoral studies, I plan to further explore <strong>Embodied AI and World Models</strong>, focusing on how agents learn physical properties and dynamics through environmental interaction and transfer acquired knowledge across objects and tasks to improve generalization and autonomous decision-making in open-world environments.
-                </p>
+                <p data-i18n-html="bio.p1">I am an undergraduate student majoring in Computer Science and Technology at <a class="institution-link" href="https://www.neu.edu.cn/" target="_blank" rel="noopener noreferrer">Northeastern University</a>. I will join the School of Artificial Intelligence at <a class="institution-link" href="https://www.zju.edu.cn/" target="_blank" rel="noopener noreferrer">Zhejiang University</a> as a direct-entry Ph.D. student in Fall 2027.</p>
+                <p data-i18n-html="bio.p2">Previously, I was a research intern at <a class="institution-link" href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">Tsinghua University</a>, where I worked on <strong>Visual In-Context Learning</strong> and <strong>Visual Abstract Reasoning</strong>. My current research interests lie in <strong>Embodied AI</strong> and <strong>World Models</strong>.</p>
+                <p data-i18n-html="bio.internship">I am currently seeking a <strong>research internship</strong>. Please <a href="mailto:panhh@mails.neu.edu.cn">email me</a> if you know of an opportunity.</p>
             </div>
 
             <!-- Education and Internship Timeline -->
@@ -204,13 +201,14 @@
                             <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Luo_Love_Me_Love_My_Label_Rethinking_the_Role_of_Labels_CVPR_2026_paper.pdf" target="_blank" rel="noopener noreferrer">Love Me, Love My Label: Rethinking the Role of Labels in Prompt Retrieval for Visual In-Context Learning</a>
                         </h3>
                         <p class="pub-authors">
-                            Tianci Luo, <strong>Haohao Pan</strong> (Equal Contribution), Jinpeng Wang, Niu Lian, Xinrui Chen, Bin Chen, Shu-Tao Xia, and Chun Yuan
+                            Tianci Luo<sup>*</sup>, <strong>Haohao Pan</strong><sup>*</sup>, Jinpeng Wang, Niu Lian, Xinrui Chen, Bin Chen, Shu-Tao Xia, and Chun Yuan
                         </p>
+                        <p class="equal-note"><sup>*</sup> <span data-i18n="publication.equal">Equal contribution.</span></p>
                         <p class="pub-venue">
                             <em>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</em>, 2026
                             <span class="pub-rank">CCF-A</span>
                         </p>
-                        <p class="pub-note" data-i18n="publication.note">Co-first author. Proposed LaPR, a label-aware prompt retrieval framework that achieves state-of-the-art results on foreground segmentation, object detection, and image colorization.</p>
+                        <p class="pub-note" data-i18n="publication.note">We show that visually similar prompts can have inconsistent labels, limiting visual in-context learning. LaPR addresses this issue through label-aware prompt retrieval with query-adaptive mixture-of-experts routing.</p>
                         <div class="pub-buttons">
                             <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Luo_Love_Me_Love_My_Label_Rethinking_the_Role_of_Labels_CVPR_2026_paper.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf">
                                 PDF
@@ -218,6 +216,19 @@
                             <a href="https://arxiv.org/abs/2604.03657" target="_blank" rel="noopener noreferrer" class="btn-arxiv">
                                 arXiv
                             </a>
+                            <button type="button" id="bib-toggle" aria-controls="lapr-citation" aria-expanded="false">BibTeX</button>
+                        </div>
+                        <div id="lapr-citation" hidden>
+                            <button type="button" id="bib-copy" data-i18n="publication.copy">Copy BibTeX</button>
+                            <span id="bib-status" role="status"></span>
+                            <pre>@InProceedings{Luo_2026_CVPR,
+  author = {Luo, Tianci and Pan, Haohao and Wang, Jinpeng and Lian, Niu and Chen, Xinrui and Chen, Bin and Xia, Shu-Tao and Yuan, Chun},
+  title = {Love Me, Love My Label: Rethinking the Role of Labels in Prompt Retrieval for Visual In-Context Learning},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  month = {June},
+  year = {2026},
+  pages = {38774--38783}
+}</pre>
                         </div>
                     </div>
                 </li>
@@ -393,6 +404,26 @@
         updateActiveNav();
 
         // Single-page English / Chinese localization.
+        const citation = document.getElementById('lapr-citation');
+        const bibToggle = document.getElementById('bib-toggle');
+        const bibStatus = document.getElementById('bib-status');
+        bibToggle.addEventListener('click', () => {
+            citation.hidden = !citation.hidden;
+            bibToggle.setAttribute('aria-expanded', String(!citation.hidden));
+            bibStatus.textContent = '';
+        });
+        document.getElementById('bib-copy').addEventListener('click', async () => {
+            const entry = citation.querySelector('pre');
+            try {
+                await navigator.clipboard.writeText(entry.textContent);
+                bibStatus.textContent = currentLanguage === 'zh' ? '已复制' : 'Copied';
+            } catch {
+                const selection = window.getSelection();
+                selection.selectAllChildren(entry);
+                bibStatus.textContent = currentLanguage === 'zh' ? '已选中，请手动复制' : 'Selected. Please copy manually.';
+            }
+        });
+
         const languageToggle = document.getElementById('language-toggle');
         const localizedNodes = [...document.querySelectorAll('[data-i18n], [data-i18n-html]')];
         const englishContent = new Map(localizedNodes.map(node => [
@@ -412,8 +443,9 @@
             'section.news': '新闻',
             'news.date': '[2026年9月]',
             'news.zju': `🎉 我已获得<a class="institution-link" href="https://www.zju.edu.cn/" target="_blank" rel="noopener noreferrer">浙江大学</a>人工智能学院直博录取资格，计划于 2027 年秋季入学。`,
-            'bio.p1': `目前是<a class="institution-link" href="https://www.neu.edu.cn/" target="_blank" rel="noopener noreferrer">东北大学</a>计算机科学与技术专业本科生。本科期间，我曾在<a class="institution-link" href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">清华大学</a>开展科研实习，研究工作主要围绕<strong>视觉上下文学习（Visual In-Context Learning）</strong>、<strong>多模态大模型</strong>与<strong>视觉抽象推理</strong>展开，关注如何利用上下文示例提升视觉模型的任务适应能力，以及如何增强模型对视觉结构与抽象规则的理解和推理能力。`,
-            'bio.p2': `博士阶段，我计划进一步探索<strong>具身智能（Embodied AI）与世界模型（World Models）</strong>，重点关注智能体如何通过环境交互学习物理属性与动力学规律，以及如何将所获得的知识迁移至不同物体与任务，以提升开放环境中的泛化能力与自主决策能力。`,
+            'bio.p1': `我是<a class="institution-link" href="https://www.neu.edu.cn/" target="_blank" rel="noopener noreferrer">东北大学</a>计算机科学与技术专业的本科生，将于 2027 年秋季进入<a class="institution-link" href="https://www.zju.edu.cn/" target="_blank" rel="noopener noreferrer">浙江大学</a>人工智能学院直接攻读博士学位。`,
+            'bio.p2': `我曾在<a class="institution-link" href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">清华大学</a>开展科研实习，研究<strong>视觉上下文学习</strong>和<strong>视觉抽象推理</strong>。我目前的研究兴趣是<strong>具身智能</strong>和<strong>世界模型</strong>。`,
+            'bio.internship': `我目前正在寻找<strong>科研实习</strong>机会。如有合适的机会，欢迎<a href="mailto:panhh@mails.neu.edu.cn">邮件联系我</a>。`,
             'institution.neu': '东北大学',
             'institution.zju': '浙江大学',
             'institution.tsinghua': '清华大学',
@@ -432,7 +464,9 @@
             'research.statement': '我的研究兴趣集中于<strong>空间智能（Spatial Intelligence）</strong>、<strong>具身智能（Embodied Intelligence）</strong>与<strong>智能体（AI Agent）</strong>。我关注智能系统对三维空间、场景结构与物理关系的理解与推理，研究感知、规划与行动闭环，以及智能体在真实或仿真环境中的学习，并进一步探索多模态智能体的任务规划、工具使用、环境交互与长程自主行动能力。',
             'section.publications': '论文发表',
             'publication.view': '查看大图',
-            'publication.note': '共同第一作者，提出标签感知提示检索框架 LaPR，在前景分割、目标检测和图像着色任务上取得 SOTA 效果',
+            'publication.equal': '共同第一作者，贡献相同。',
+            'publication.copy': '复制 BibTeX',
+            'publication.note': '我们发现，视觉上相似的提示示例可能存在标签不一致的问题，从而限制视觉上下文学习的效果。为此，LaPR 在标签感知的提示检索中引入了根据查询自适应路由的混合专家机制。',
             'section.projects': '开源项目',
             'project.subtitle': '交互式长视频理解多智能体系统',
             'project.description': '构建“规划—定位—推理—审核—修正”的多智能体闭环，通过 Super / Macro / Micro Event 多级记忆图谱定位长视频中的关键片段，并结合帧级视觉推理与 Visual Critic 证据审核，实现可追溯、可自我修正的长视频问答。',
@@ -517,6 +551,7 @@
 
             document.documentElement.lang = currentLanguage === 'zh' ? 'zh-CN' : 'en';
             document.title = currentLanguage === 'zh' ? '潘好好 - 个人学术主页' : 'Haohao Pan - Academic Homepage';
+            bibStatus.textContent = '';
             languageToggle.textContent = currentLanguage === 'zh' ? 'English' : '中文';
             languageToggle.setAttribute('aria-label', currentLanguage === 'zh' ? '切换至英文版' : 'Switch to the Chinese version');
             document.querySelector('.navbar').setAttribute('aria-label', currentLanguage === 'zh' ? '主导航' : 'Primary navigation');
